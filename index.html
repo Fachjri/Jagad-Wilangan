@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Wilangan Basa Jawa - Kelas VIII</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- LAYER 1: PAMBUKA -->
+    <div id="pambuka" class="layer active">
+        <div class="pambuka-content">
+            <div class="logo">
+                <div class="logo-icon">Jagad Wilangan</div>
+            </div>
+            <h1> Dunia Pembelajaran Angka Jawa</h1>
+            <h2>Kelas VIII</h2>
+            <div class="creator-info">
+                <p>Dening:</p>
+                <p><strong>Adjihad Fachrul Al Fajri</strong></p>
+                <p>24020230028</p>
+            </div>
+            <button class="next-btn" onclick="showLayer('menu')">
+                <i class="fas fa-play"></i> WIWIT
+            </button>
+        </div>
+    </div>
+
+    <!-- LAYER 2: MENU - URUTAN DIPERBARUI -->
+    <div id="menu" class="layer">
+        <!-- TOMBOL PROFIL HANYA DI MENU -->
+        <div class="profile-corner-btn" onclick="showLayer('profil')">
+            <i class="fas fa-user"></i>
+        </div>
+        
+        <div class="menu-content">
+            <h1><i class="fas fa-compass"></i> MENU UTAMA</h1>
+            <div class="menu-grid">
+                <div class="menu-item" onclick="showLayer('pandom')">
+                    <div class="menu-icon"><i class="fas fa-info-circle"></i></div>
+                    <h3>Pandom</h3>
+                    <p>Katrangan Media</p>
+                </div>
+                <div class="menu-item" onclick="showLayer('kompetensi')">
+                    <div class="menu-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Kompetensi</h3>
+                    <p>KI, KD, lan Indikator</p>
+                </div>
+                <div class="menu-item" onclick="showLayer('materi')">
+                    <div class="menu-icon"><i class="fas fa-book-open"></i></div>
+                    <h3>Materi</h3>
+                    <p>Aksara & Wilangan</p>
+                </div>
+                <div class="menu-item" onclick="showLayer('gladhen')">
+                    <div class="menu-icon"><i class="fas fa-pencil-alt"></i></div>
+                    <h3>Gladhen</h3>
+                    <p>Latihan Soal</p>
+                </div>
+                <div class="menu-item" onclick="showLayer('dolanan')">
+                    <div class="menu-icon"><i class="fas fa-gamepad"></i></div>
+                    <h3>Dolanan</h3>
+                    <p>Game Interaktif</p>
+                </div>
+            </div>
+            <button class="back-btn" onclick="showLayer('pambuka')">
+                <i class="fas fa-home"></i> Kembali
+            </button>
+        </div>
+    </div>
+
+    <!-- LAYER 3: PANDOM -->
+    <div id="pandom" class="layer">
+        <div class="content-wrapper">
+            <h1><i class="fas fa-info-circle"></i> PANDOM</h1>
+            <div class="pandom-content">
+                <div class="pandom-card">
+                    <h2>Katrangan <Menu></Menu></h2>
+                    <p>Media menika ngandhut materi, dolanan, lan gladen kanggé ngingkat katerampilan maos lan nyerat Aksara Jawa.</p>
+                </div>
+                 <div class="pandom-card">
+                        <h2>Materi</h2>
+                        <p>wosipun saking materi menika yaiku:</p>
+                        <p>wujudipun Aksara Wilangan, paugeran panyeratan, lan tuladha panyeratan</p>
+                    </div>
+                    <div class="pandom-card">
+                        <h2>Gladhen</h2>
+                        <p>Jinising gladhen menika wonten kalih (2) latihan. </p>
+                        <p>Ingkang latihan sepisan yaiku pilihan ganda. siswa kedah milih salah satunggal jawaban ingkang leres saking pilihan (A,B,C,D)</p>
+                        <p>Ingkang latihan kaping pindo yaiku nglengkapi kalimat ingkang rumpang utawi kirang. </p>
+                    </div>
+            </div>
+            <button class="back-btn" onclick="showLayer('menu')">
+                <i class="fas fa-arrow-left"></i> Kembali ke Menu
+            </button>
+        </div>
+    </div>
+
+    <!-- LAYER 4: KOMPETENSI -->
+    <div id="kompetensi" class="layer">
+        <div class="content-wrapper">
+            <h1><i class="fas fa-graduation-cap"></i> KOMPETENSI</h1>
+            <div class="competency-content">
+                <div class="competency-card">
+                    <h2>KOMPETENSI INTI</h2>
+                    <p>Peserta didik mampu menulis gagasan, pikiran, pandangan, arahan atau pesan tertulis untuk berbagai tujuan secara logis,
+kritis, dan kreatif; peserta didik menyampaikan ungkapan rasa simpati, empati, peduli, dan pendapat pro/kontra secara
+etis dalam memberikan penghargaan secara tertulis dalam teks multimoda; Peserta didik mampu menggunakan dan
+mengembangkan kosakata baru yang memiliki makna denotatif, konotatif, dan kiasan untuk menulis.
+Peserta didik menyampaikan tulisan berdasarkan fakta, pengalaman, dan imajinasi secara indah dan menarik dalam
+bentuk prosa dan puisi dengan penggunaan kosakata secara kreatif pada teks beraksara Jawa.</p>
+                </div>
+                <div class="competency-card">
+                    <h2>INDIKATOR</h2>
+                    <p>- Setelah pembelajaran, peserta didik mampu menyebutkan dan menuliskan bentuk aksara wilangan dengan sesuai dengan bentuk baku.</p>
+                    
+                    <p>- Peserta didik mampu menganalisis penggunaan aksar awilangan dalam penulisan kata, kalimat, dan teks berbahasa jawa, serta membedakan penggunaannya dengan aksara nglegena.</p>
+                    
+                    <p>- Peserta didik mampu mengubah bilangan berhuruf latin menjadi aksara wilangan dalam konteks kalimat sederhana dan menafsirkan maknanya secara tepat</p>
+                </div>
+            </div>
+            <button class="back-btn" onclick="showLayer('menu')">
+                <i class="fas fa-arrow-left"></i> Kembali ke Menu
+            </button>
+        </div>
+    </div>
+
+    <!-- LAYER 5: MATERI -->
+    <div id="materi" class="layer">
+        <div class="content-wrapper">
+            <h1><i class="fas fa-book-open"></i> MATERI</h1>
+            <div class="materi-content">
+                <div class="materi-section">
+                    <h2><i class="fas fa-hashtag"></i> Wilangan (Angka Jawa)</h2>
+                    <div class="wilangan-grid">
+                        <div class="wilangan-card">
+                            <div class="angka-jawa">꧐</div>
+                            <div class="angka-latin">0 - nul</div>
+                        </div>
+                        <div class="wilangan-card">
+                            <div class="angka-jawa">꧑</div>
+                            <div class="angka-latin">1 -</div>
+                        </div>
+                        <div class="wilangan-card">
+                            <div class="angka-jawa">꧒</div>
+                            <div class="angka-latin">2 -</div>
+                        </div>
+                        <div class="wilangan-card">
+                            <div class="angka-jawa">꧓</div>
+                            <div class="angka-latin">3 -</div>
+                        </div>
+                        <div class="wilangan-card">
+                            <div class="angka-jawa">꧔</div>
+                            <div class="angka-latin">4 -</div>
+                        </div>
+                        <div class="wilangan-card">
+                            <div class="angka-jawa">꧕</div>
+                            <div class="angka-latin">5 -</div>
+                        </div>
+                        <div class="wilangan-card">
+                            <div class="angka-jawa">꧖</div>
+                            <div class="angka-latin">6 -</div>
+                        </div>
+                        <div class="wilangan-card">
+                            <div class="angka-jawa">꧗</div>
+                            <div class="angka-latin">7 -</div>
+                        </div>
+                        <div class="wilangan-card">
+                            <div class="angka-jawa">꧘</div>
+                            <div class="angka-latin">8 -</div>
+                        </div>
+                        <div class="wilangan-card">
+                            <div class="angka-jawa">꧙</div>
+                            <div class="angka-latin">9 -</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="materi-section">
+                    <h2><i class="fas fa-ruler-combined"></i> Paugeran Panyeratan & Tuladha</h2>
+                    <div class="paugeran-content">
+                        <div class="paugeran-item">
+                            <h3>Aturan Penulisan</h3>
+                            <p>Nalika nyerat angka jawa kedah dipunwiwiti lan dipunpungkasi pada pangkat (꧇). Mula anggenipun nyerat angka jawa dipunapit dening pada pangkat (꧇).</p>
+                        </div>
+
+                        <div class="paugeran-item">
+                            <h3>Tuladha Penggunaan:</h3>
+                            
+                            <div class="usage-category">
+                                <h4>Jumlah</h4>
+                                <p>Murid kelas 8 totale ana 120.=</p>
+                                <p class="jawa-text">ꦩꦸꦫꦶꦢ꧀ꦏꦼꦭꦱ꧀<strong>꧇꧘꧇</strong> ꦠꦺꦴꦠꦭꦺꦲꦤ<strong> ꧇꧑꧒꧐꧇</strong></p>
+                            </div>
+                            
+                            <div class="usage-category">
+                                <h4>Luas</h4>
+                                <p>ruang kelasku ambane 68 meter persegi.</p>
+                                <p class="jawa-text">ꦫꦸꦮꦁꦏꦼꦭꦱ꧀ꦏꦸꦲꦩ꧀ꦧꦤꦺ<strong>꧇꧖꧘꧇</strong>ꦩꦺꦠꦼꦂꦥꦼꦂꦱꦼꦒꦶ</p>
+                            </div>
+                            
+                            <div class="usage-category">
+                                <h4>Satuan Waktu</h4>
+                                <p>Sesuk ana senam jam 7.45 esuk.</p>
+                                <p class="jawa-text">ꦱꦺꦱꦸꦏ꧀ꦲꦤꦱꦼꦤꦩ꧀ꦗꦩ꧀<strong>꧇꧗꧈꧔꧕꧇</strong>ꦲꦺꦱꦸꦏ꧀</p>
+                            </div>
+                            
+                            <div class="usage-category">
+                                <h4>Nilai uang</h4>
+                                <p>Bukuku regane 2000 rupiyah</p>
+                                <p class="jawa-text">ꦧꦸꦏꦸꦏꦸꦫꦼꦒꦤꦺ<strong>꧇꧒꧐꧐꧐꧇</strong>ꦫꦸꦥꦶꦪꦃ</p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="back-btn" onclick="showLayer('menu')">
+                <i class="fas fa-arrow-left"></i> Kembali ke Menu
+            </button>
+        </div>
+    </div>
+
+    <!-- LAYER 6: GLADHEN -->
+    <div id="gladhen" class="layer">
+        <div class="content-wrapper">
+            <h1><i class="fas fa-pencil-alt"></i> GLADHEN</h1>
+            <div class="gladhen-container">
+                <!-- TAMPILAN AWAL GLADHEN -->
+                <div class="gladhen-intro" id="gladhenIntro">
+                    <div class="intro-content">
+                        <div class="intro-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h2>Selamat Datang di Gladhen!</h2>
+                        <p>Pilih jenis latihan yang ingin Anda kerjakan:</p>
+                        
+                        <div class="exercise-options">
+                            <div class="exercise-card" onclick="startExercise('pilihan-ganda')">
+                                <div class="exercise-icon">
+                                    <i class="fas fa-list-ol"></i>
+                                </div>
+                                <h3>Latihan 1: Pilihan Ganda</h3>
+                                <p>Pilih jawaban yang tepat dari beberapa pilihan</p>
+                                <div class="exercise-info">
+                                    <span class="info-item"><i class="fas fa-question-circle"></i> 9 Soal</span>
+                                    <span class="info-item"><i class="fas fa-clock"></i> 20 Menit</span>
+                                </div>
+                            </div>
+                            
+                            <div class="exercise-card" onclick="startExercise('melengkapi')">
+                                <div class="exercise-icon">
+                                    <i class="fas fa-edit"></i>
+                                </div>
+                                <h3>Latihan 2: Melengkapi Paragraf</h3>
+                                <p>Lengkapi paragraf yang rumpang dengan jawaban tepat</p>
+                                <div class="exercise-info">
+                                    <span class="info-item"><i class="fas fa-question-circle"></i> 3 Soal</span>
+                                    <span class="info-item"><i class="fas fa-clock"></i> 15 Menit</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="intro-instruction">
+                            <h4><i class="fas fa-lightbulb"></i> Petunjuk:</h4>
+                            <ul>
+                                <li>Baca setiap soal dengan teliti</li>
+                                <li>Pilih atau tulis jawaban yang menurut Anda benar</li>
+                                <li>Periksa jawaban sebelum mengumpulkan</li>
+                                <li>Nilai akan dihitung otomatis</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LATIHAN PILIHAN GANDA -->
+                <div class="exercise-content" id="exercisePilihanGanda" style="display: none;">
+                    <div class="exercise-header">
+                        <h2><i class="fas fa-list-ol"></i> Latihan 1: Pilihan Ganda</h2>
+                        <div class="exercise-progress">
+                            <span id="pgProgress">Soal 1/9</span>
+                        </div>
+                    </div>
+
+                    <div class="soal-container" id="soalContainerPG">
+                        <!-- Soal pilihan ganda akan di-generate oleh JavaScript -->
+                    </div>
+
+                    <div class="exercise-navigation">
+                        <button class="nav-btn prev-btn" onclick="prevSoalPG()" id="prevBtnPG" disabled>
+                            <i class="fas fa-arrow-left"></i> Sebelumnya
+                        </button>
+                        <button class="nav-btn next-btn" onclick="nextSoalPG()" id="nextBtnPG">
+                            Berikutnya <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button class="nav-btn submit-btn" onclick="submitPilihanGanda()" id="submitBtnPG" style="display: none;">
+                            <i class="fas fa-paper-plane"></i> Kumpulkan
+                        </button>
+                    </div>
+                </div>
+
+                <!-- LATIHAN MELENGKAPI -->
+                <div class="exercise-content" id="exerciseMelengkapi" style="display: none;">
+                    <div class="exercise-header">
+                        <h2><i class="fas fa-edit"></i> Latihan 2: Melengkapi Paragraf</h2>
+                        <div class="exercise-progress">
+                            <span id="mlProgress">Soal 1/7</span>
+                        </div>
+                    </div>
+
+                    <div class="soal-container" id="soalContainerML">
+                        <!-- Soal melengkapi akan di-generate oleh JavaScript -->
+                    </div>
+
+                    <div class="exercise-navigation">
+                        <button class="nav-btn prev-btn" onclick="prevSoalML()" id="prevBtnML" disabled>
+                            <i class="fas fa-arrow-left"></i> Sebelumnya
+                        </button>
+                        <button class="nav-btn next-btn" onclick="nextSoalML()" id="nextBtnML">
+                            Berikutnya <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button class="nav-btn submit-btn" onclick="submitMelengkapi()" id="submitBtnML" style="display: none;">
+                            <i class="fas fa-paper-plane"></i> Kumpulkan
+                        </button>
+                    </div>
+                </div>
+
+                <!-- HASIL GLADHEN -->
+                <div class="gladhen-result" id="gladhenResult" style="display: none;">
+                    <div class="result-summary">
+                        <div class="result-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Hasil Gladhen</h3>
+                        <div class="score-display">
+                            <span class="score-label">Total Nilai:</span>
+                            <span class="score-value" id="totalScore">0</span>
+                            <span class="score-max">/100</span>
+                        </div>
+                        <div class="result-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Jawaban Benar:</span>
+                                <span class="detail-value" id="correctAnswers">0</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Total Soal:</span>
+                                <span class="detail-value" id="totalQuestions">0</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Waktu:</span>
+                                <span class="detail-value" id="completionTime">-</span>
+                            </div>
+                        </div>
+                        <div class="result-actions">
+                            <button class="action-btn review-btn" onclick="reviewAnswers()">
+                                <i class="fas fa-redo"></i> Lihat Kembali
+                            </button>
+                            <button class="action-btn menu-btn" onclick="showLayer('menu')">
+                                <i class="fas fa-home"></i> Kembali ke Menu
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- TOMBOL KEMBALI STANDAR -->
+            <div style="margin-top: 20px; text-align: center;">
+                <button class="back-btn" onclick="showLayer('menu')" id="standardBackBtn">
+                    <i class="fas fa-arrow-left"></i> Kembali ke Menu
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LAYER 7: DOLANAN - COMING SOON -->
+    <div id="dolanan" class="layer">
+        <div class="content-wrapper">
+            <h1><i class="fas fa-gamepad"></i> DOLANAN</h1>
+            <div class="dolanan-container">
+                <div class="game-info">
+                    <h2><i class="fas fa-tools"></i> Sedang Dalam Pengembangan</h2>
+                    <p>Fitur dolanan (game interaktif) sedang dalam pengembangan.</p>
+                    <p>Silakan coba fitur <strong>Gladhen</strong> untuk berlatih menulis Aksara Jawa!</p>
+                </div>
+
+                <div class="coming-soon">
+                    <div class="coming-soon-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Coming Soon</h3>
+                    <p>Fitur game interaktif akan segera hadir!</p>
+                </div>
+            </div>
+            <button class="back-btn" onclick="showLayer('menu')">
+                <i class="fas fa-arrow-left"></i> Kembali ke Menu
+            </button>
+        </div>
+    </div>
+
+          <!-- LAYER 8: PROFIL -->
+    <div id="profil" class="layer">
+        <div class="content-wrapper">
+            <h1><i class="fas fa-user-tie"></i> PROFIL</h1>
+
+            <div class="profile-content">
+                <!-- KARTU DOSEN -->
+                <div class="profile-card">
+                    <div class="profile-photo-container">
+                        <div class="profile-photo">
+                            <img src="asset/image/dosen.jpg" alt="Foto Dosen Pembimbing" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <i class="fas fa-user-graduate" style="display: none;"></i>
+                        </div>
+                    </div>
+                    <h2>DOSEN PEMBIMBING</h2>
+                    <p><strong>Dr Nurhidayati S.Pd., M.Hum.</strong></p>
+                    <p>Pembimbing Media Pembelajaran</p>
+                    <p>Universitas Negeri Yogyakarta</p>
+                </div>
+                <div class="profile-card">
+                <div class="profile-photo-container">
+                    <div class="profile-photo">
+                        <img src="asset/image/dosen 2.jpg" alt="Foto Dosen Pembimbing 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <i class="fas fa-user-graduate" style="display: none;"></i>
+                    </div>
+                </div>
+                <h2>DOSEN PEMBIMBING 2</h2>
+                <p><strong>Husein Erwinsyah, M.Pd.</strong></p>
+                <p>Pembimbing Media Pembelajaran</p>
+                <p>Universitas Negeri Yogyakarta</p>
+            </div>
+
+                <!-- KARTU MAHASISWA -->
+                <div class="profile-card">
+                    <div class="profile-photo-container">
+                        <div class="profile-photo">
+                            <img src="asset/image/mahasisea.jpg" alt="Foto Mahasiswa" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <i class="fas fa-user" style="display: none;"></i>
+                        </div>
+                    </div>
+                    <h2>MAHASISWA PANGIRIPA MEDIA</h2>
+                    <p><strong>Adjihad Fachrul Al Fajri</strong></p>
+                    <p>NIM: 24020230028</p>
+                    <p>Program Studi Pendidikan Bahasa Daerah</p>
+                </div>
+            </div>
+            <button class="back-btn" onclick="showLayer('menu')">
+                <i class="fas fa-arrow-left"></i> Kembali ke Menu
+            </button>
+        </div>
+    </div>
+<!-- ELEMEN AUDIO DAN KONTROL VOLUME -->
+<audio id="backgroundMusic" loop>
+    <source src="asset/audio/LESTARI (Orchestra Version) (mp3cut.net).mp3" type="audio/mpeg">
+    <source src="asset/audio/LESTARI (Orchestra Version) (mp3cut.net).mp3" type="audio/ogg">
+    Browser Anda tidak mendukung elemen audio.
+</audio>
+
+<!-- KONTROL VOLUME FLOATING -->
+<div id="volumeControl" class="volume-control">
+    <button id="volumeToggle" class="volume-btn">
+        <i class="fas fa-volume-up"></i>
+    </button>
+    <div class="volume-slider-container">
+        <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="50">
+        <div class="volume-level" id="volumeLevel">50%</div>
+    </div>
+</div>
+    <script src="script.js"></script>
+    <!-- Background Elements -->
+<div class="background-elements">
+    <div class="bg-element">ꦮ</div>
+    <div class="bg-element">ꦶ</div>
+    <div class="bg-element">ꦭ</div>
+    <div class="bg-element">ꦔ</div>
+    <div class="bg-element">ꦤ꧀</div>
+</div>
+
+<!-- Floating Particles -->
+<div id="particles-container"></div>
+
+<!-- ELEMEN AUDIO DAN KONTROL VOLUME -->
+<audio id="backgroundMusic" loop>
+    <source src="asset/audio/background-music.mp3" type="audio/mpeg">
+    Browser Anda tidak mendukung elemen audio.
+</audio>
+
+<div id="volumeControl" class="volume-control">
+    <button id="volumeToggle" class="volume-btn">
+        <i class="fas fa-volume-up"></i>
+    </button>
+    <div class="volume-slider-container">
+        <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="50">
+        <div class="volume-level" id="volumeLevel">50%</div>
+    </div>
+</div>
+<!-- Enhanced Background Elements -->
+<div class="aksara-background">
+    <div class="aksara-silhouette">ꦲ</div>
+    <div class="aksara-silhouette">ꦤ</div>
+    <div class="aksara-silhouette">ꦕ</div>
+    <div class="aksara-silhouette">ꦫ</div>
+    <div class="aksara-silhouette">ꦠ</div>
+</div>
+
+<!-- Ornamental Borders -->
+<div class="ornamental-border border-top"></div>
+<div class="ornamental-border border-bottom"></div>
+
+<!-- Batik Pattern Elements -->
+<div class="batik-pattern batik-1"></div>
+<div class="batik-pattern batik-2"></div>
+
+<!-- Floating Particles -->
+<div id="particles-container"></div>
+
+<!-- Existing Audio and Volume Control -->
+<audio id="backgroundMusic" loop>
+    <source src="asset/audio/background-music.mp3" type="audio/mpeg">
+    Browser Anda tidak mendukung elemen audio.
+</audio>
+
+<div id="volumeControl" class="volume-control">
+    <button id="volumeToggle" class="volume-btn">
+        <i class="fas fa-volume-up"></i>
+    </button>
+    <div class="volume-slider-container">
+        <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="50">
+        <div class="volume-level" id="volumeLevel">50%</div>
+    </div>
+</div>
+</body>
+</html>
